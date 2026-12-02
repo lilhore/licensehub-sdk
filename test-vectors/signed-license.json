@@ -1,0 +1,12 @@
+{
+  "envelope": {
+    "envelopeVersion": 1,
+    "kid": "interop-test-key",
+    "payload": "eyJhbGxvd2VkVmVyc2lvbnMiOlsiMi40LjAiXSwiY3VzdG9tZXJJZCI6ImN1c3RvbWVyLWludGVyb3AiLCJleHBpcmVzQXQiOiIyMDMwLTEyLTMxVDIzOjU5OjU5Ljk5OTk5OVoiLCJmZWF0dXJlcyI6WyJhbmFseXRpY3MiLCJyZXBvcnRzIl0sImlzc3VlZEF0IjoiMjAzMC0wMS0wMVQwMDowMDowMFoiLCJraWQiOiJpbnRlcm9wLXRlc3Qta2V5IiwibGljZW5zZUlkIjoibGljZW5zZS1pbnRlcm9wIiwibGljZW5zZVR5cGUiOiJTVUJTQ1JJUFRJT04iLCJtYXhEZXZpY2VzIjo1LCJvcmdhbml6YXRpb25JZCI6Im9yZ2FuaXphdGlvbi1pbnRlcm9wIiwicGF5bG9hZFZlcnNpb24iOjEsInByb2R1Y3RJZCI6InByb2R1Y3QtaW50ZXJvcCIsInZhbGlkRnJvbSI6IjIwMzAtMDEtMDFUMDA6MDA6MDBaIn0",
+    "signature": "Enc1xAYfGCozxp9T5h1Ys-GNbAMBr1ETsGWQKap1ouROJ5rhvwz7Li5W6swQl73JaruoKqP344hqJh8tScG8BQ"
+  },
+  "expectedProductId": "product-interop",
+  "expectedProductVersion": "2.4.0",
+  "keyId": "interop-test-key",
+  "publicKey": "MCowBQYDK2VwAyEA5uJmd57DskpuWkN3NKoB1Lh/Fc9sjYdgEwsM2C6c4Sw="
+}

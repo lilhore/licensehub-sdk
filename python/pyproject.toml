@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "licensehub-sdk"
+version = "0.1.0"
+description = "Offline validation for LicenseHub signed licenses"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["cryptography>=41.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+licensehub_sdk = ["py.typed"]
