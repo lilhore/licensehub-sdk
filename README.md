@@ -9,7 +9,7 @@ and claim checks; neither package contains or needs the private signing key.
 Build and test:
 
 ```powershell
-cd licensehub-sdk\java
+cd java
 mvn test
 ```
 
@@ -38,7 +38,7 @@ LicenseValidator validator = new LicenseValidator(Map.of(
 Build and test:
 
 ```powershell
-cd licensehub-sdk\python
+cd python
 python -m pip install -e .
 python -m unittest discover -s tests
 ```
